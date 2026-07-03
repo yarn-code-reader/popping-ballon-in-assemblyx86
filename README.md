@@ -1,3 +1,4 @@
+
 # 🎈 Popping Ballons — A Tangled-Themed Game in x86 Assembly
 
 > A complete game built entirely from scratch in x86 Assembly for the **COAL (Computer Organization & Assembly Language)** course  no game engines, no libraries, just raw VGA graphics, manual memory management, and a lot of patience.
@@ -47,6 +48,11 @@ dosbox game.com
 ## 🖼️ Screenshots
 
 <img width="640" height="386" alt="game_start_screen_coal_project_3rdsem" src="https://github.com/user-attachments/assets/aecf5a8a-22f3-4852-b938-8d97bb61cbe5" />
+
+<img width="631" height="375" alt="game_play_screen_2_coal_project_3rdsem" src="https://github.com/user-attachments/assets/1828a33a-5b6f-462c-aab4-d21bc6ce65ec" />
+<img width="625" height="371" alt="game_play_screen_1_coal_project_3rdsem" src="https://github.com/user-attachments/assets/682b6894-e8c7-4f2a-b2c9-b897f17afb98" />
+<img width="636" height="386" alt="game_pause_screen_coal_project_3rdsem" src="https://github.com/user-attachments/assets/5eb9e0c4-73e9-4692-9639-1f68ff23f7c4" />
+<img width="638" height="371" alt="game_over_screen_coal_project_3rdsem" src="https://github.com/user-attachments/assets/d1c0679d-1dbe-411e-810d-b8cfd46e411d" />
 
 ## 📚 What I Learned
 
