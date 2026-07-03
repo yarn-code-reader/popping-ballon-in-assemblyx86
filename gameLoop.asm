@@ -11,10 +11,17 @@ initial_tick_Count: dw 0
 gameloop:
 ;  cmp word [cs:start_screen_active], 1
 ;  je startScreen
+ cmp word [cs:start_screen_active], 1
+ je startScreen
  cmp word [cs:game_screen_active], 1
  je gameScreen
+ cmp word [cs:gameover_screen_active], 1
+ je gameOverLoop
  ret
  ;jnz before_inifnite_loop
+
+gameOverLoop:
+ ret
 
 
 gameScreen:
@@ -68,7 +75,6 @@ jne skipgame
  mov word [cs:game_screen_drawn], 0
 mov [cs:gameover_screen_active], 1
 call gameOverScreen
-int3
  ; call spawnBalloons
  ; call moveBalloons
  ; call checkCollisions
@@ -256,7 +262,7 @@ update_spawn_timer:
     jmp not_yet
 
     another_label:
-    int3
+    ; ballon_count_temp == ballon_count, nothing to do
     mov ax, [ballon_count_temp]
     mov ax, [ballon_count]
 

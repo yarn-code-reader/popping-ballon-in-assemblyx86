@@ -14,10 +14,10 @@ ballon_height : dw 30
 old_key_board_isr : dd 0
 font : incbin "myfont.font"
 ;booleans to see which screen is active
-start_screen_active : dw 0
+start_screen_active : dw 1
 game_screen_active : dw 0
 pause_screen_active : dw 0
-gameover_screen_active : dw 1
+gameover_screen_active : dw 0
 
 start:
  
